@@ -1,0 +1,20 @@
+Race coach
+Copyright (c) 2026 Zayd Carelse. All rights reserved.
+
+You may:
+- download, install and use this app free of charge
+- share unmodified copies of it, free of charge, with this
+  licence included
+
+Without written permission from Zayd Carelse, you may not:
+- sell the app, or charge for access to it or any part of it
+- change the app or its code, or make new work based on it
+- share changed versions
+- remove or alter this copyright notice
+
+Parts made by others, such as track map data, remain under
+their own licences.
+
+The app is provided "as is", without warranty of any kind. To the
+extent the law allows, the author is not liable for any loss or
+damage arising from its use.
